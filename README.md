@@ -3,6 +3,7 @@
 <td width="35%" valign="top">
 
 ![gif](https://tenor.com/view/luckystar-animegirl-goofy-gif-25419385.gif)
+![counter](https://count.getloli.com/@bondareko-g?name=bondareko-g&theme=rule34&padding=7&offset=0&align=top&scale=1&pixelated=1&darkmode=auto)
 
 </td>
 
